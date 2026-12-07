@@ -1,17 +1,11 @@
- import Navbar from "./navbar";
-import Hero from "./hero";
-import Body from "./body";
-import Footer from "./footer";
-
+import Header from './header.jsx';
+import Body from './body.jsx';
 function App() {
-    return (
+    return(
         <div>
-            <Navbar />
-            <Hero />
-            <Body />
-            <Footer />
+        < Header />
+        <Body />
         </div>
     );
 }
-
 export default App;
