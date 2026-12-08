@@ -24,27 +24,39 @@ function Body() {
         },
     ];
 
+    // 1. Create the function
+    function handleClick(product) {
+        alert(`Added ${product.name} to your cart!`);
+    }
+
     return (
         <div className="product-grid">
+
             {products.map((product) => (
-    <div className="product-card" key={product.id}>
+                <div className="product-card" key={product.id}>
 
-        <div className="product-image">
-            <img src={product.img} alt={product.name} />
+                    <div className="product-image">
+                        <img src={product.img} alt={product.name} />
+                    </div>
+
+                    <div className="product-info">
+                        <h2>{product.name}</h2>
+                        <p>Ksh {product.price}</p>
+                        <p>{product.brand}</p>
+
+                        {/* 2. Connect the function */}
+                        <button
+                            className="cart"
+                            onClick={() => handleClick(product)}
+                        >
+                            Add to Cart
+                        </button>
+                    </div>
+
+                </div>
+            ))}
+
         </div>
-
-        <div className="product-info">
-            <h2>{product.name}</h2>
-            <p>Ksh {product.price}</p>
-            <p>{product.brand}</p>
-            <button className="cart">
-                Add to Cart
-            </button>
-        </div>
-
-    </div>
-))}
-</div>
     );
 }
 
