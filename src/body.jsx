@@ -42,7 +42,7 @@ function Body() {
                     <div className="product-info">
                         <h2>{product.name}</h2>
                         <p>Ksh {product.price}</p>
-                        <p>{product.brand}</p>
+                        <p>{product.brand}</p> 
 
                         {/* 2. Connect the function */}
                         <button

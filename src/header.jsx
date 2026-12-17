@@ -1,5 +1,10 @@
 import { ShoppingCart, House, Bold } from "lucide-react";
 function Header() {
+ function handleSearch(event) {
+    event.preventDefault();
+
+    alert("Searching products...");
+}   
     return (
         <header className="header">
 
@@ -10,10 +15,17 @@ function Header() {
 
             {/* MIDDLE: SEARCH */}
             <div className="search">
+                 <form onSubmit={handleSearch}>
                 <input
                     type="search"
-                    placeholder="Search products and brands..."
+                    placeholder="Search products
+                     and brands..."
                 />
+                <button type="submit">
+            Search
+        </button>
+
+    </form>
             </div>
 
             {/* RIGHT: NAVIGATION */}
